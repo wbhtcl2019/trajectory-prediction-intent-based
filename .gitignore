@@ -1,0 +1,52 @@
+# 模型权重
+*.pt
+*.pth
+*.pkl
+*.ckpt
+
+# 数据文件
+*.csv
+raw_data/
+*.dyna
+*.geo
+
+# Grid mapping (太大)
+grid_mapping_level*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志
+*.log
+
+# 临时文件
+*.tmp
+*.bak
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 实验结果（可选：如果想保留结果，注释掉下面这些）
+# ablation_results_*.json
+# hybrid_poi_grid_results.json
